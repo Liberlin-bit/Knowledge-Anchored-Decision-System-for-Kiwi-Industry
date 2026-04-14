@@ -1,0 +1,74 @@
+version: "1.0"
+project: "KADS-Kiwi"
+
+fertilizer_tiers:
+  Chemical:
+    score_multiplier: 1.0
+    description: "普通化肥，无溢价"
+  Green:
+    score_multiplier: 1.5
+    description: "绿色种植，有生态溢价"
+  Organic:
+    score_multiplier: 3.0
+    description: "有机种植，最高生态溢价(5-10倍)"
+
+gov_order_rules:
+  has_order:
+    default_credit_boost: 0.2
+    variance_reduction: 0.6
+    description: "有政府/龙头企业订单则违约率极低"
+  no_order:
+    variance_increase: 0.4
+    description: "纯散户信用波动性增大"
+
+equipment_standards:
+  Basic:
+    min_area: 0
+    max_area: 30
+  Intermediate:
+    min_area: 30
+    max_area: 80
+  Advanced:
+    min_area: 80
+    max_area: 9999
+
+variety_characteristics:
+  Red:
+    npp_volatility: "high"
+    risk_level: "high"
+    description: "红心最娇贵，NPP波动大"
+  Green:
+    npp_volatility: "medium"
+    risk_level: "medium"
+    description: "常规品种"
+  Yellow:
+    npp_volatility: "low"
+    risk_level: "low"
+    description: "黄心抗性好"
+
+ndvi_constraints:
+  min_value: 0.0
+  max_value: 1.0
+  typical_range: [0.65, 0.85]
+  cloud_contaminated: "< 0.3"
+
+yield_standards:
+  low: 2500
+  normal: 3500
+  high: 4500
+  unit: "斤/亩"
+
+credit_thresholds:
+  A:
+    min_score: 0.85
+    color: "green"
+  B:
+    min_score: 0.6
+    color: "blue"
+  C:
+    min_score: 0.0
+    color: "red"
+
+phenology_correction:
+  pcf_aug_to_july: 1.08
+  description: "8月转7月物候修正系数"
