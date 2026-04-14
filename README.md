@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Streamlit-1.50+-red.svg" alt="Streamlit Version">
 </p>
 
-## �项目简介
+## 🥝项目简介
 
 **KADS-Kiwi** (Knowledge-Anchored Decision System for Kiwi Industry) 是一个集成了专家知识、卫星遥感数据和贝叶斯因果推理的猕猴桃产业金融评估系统。该系统通过"知识与数据双驱动"的方式，为绿色信贷提供科学、透明的信用评估。
 
